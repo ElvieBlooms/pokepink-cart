@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "pokepink",
   "title": "Pokémon Pink",
-  "version": "0.1.0-beta.3",
+  "version": "0.1.0-beta.4",
   "author": "ElvieBlooms",
   "repo": "ElvieBlooms/pokepink-cart",
   "summary": "Pokémon Pink: Special Clefairy Edition, jcferggy's Yellow hack, rebuilt as Gen1Recomp mods.",
@@ -28,8 +28,8 @@
       "id": "facets",
       "source": "github",
       "repo": "ElvieBlooms/facets",
-      "version": "1.3.3",
-      "sha256": "62b37c4bfc7b73f3430203007edc4a44a34519e62e8c5cbd3bfc443f288e7eaf",
+      "version": "1.3.5",
+      "sha256": "56d712c5c9a15877cb39c9e8fc40e51356f2111724bfc4e1c2fa8472def4e92f",
       "options": {
         "animMode": "loop",
         "classicClefairy": "pink",
@@ -43,8 +43,8 @@
       "id": "emerald_lens",
       "source": "github",
       "repo": "ElvieBlooms/emerald_lens",
-      "version": "1.2.0",
-      "sha256": "20929c94475184a091aa4a66529bc7c66ac67573b06a9e3d4bd89a4a70b5c007",
+      "version": "1.3.1",
+      "sha256": "6b6983835e735585f833b8f3cced03e686d6aac87a1c93a915c4483cff32e3b4",
       "options": {
         "characterGb1": "DAWN",
         "lookGb1_DAWN": "dawn_hikari"
@@ -54,85 +54,85 @@
       "id": "pink_partner",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.2",
-      "sha256": "db5edfa99f84aa753e76eb14bd84a895d500750bc6b3c02797bfb248671241ff"
+      "version": "0.3.3",
+      "sha256": "afdca9566fc88f400aca0501c7cc5c9a7ade5bc574a17dc9ddba9b608847ee08"
     },
     {
       "id": "pink_species",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.2",
-      "sha256": "3062d83391e598ca1b7db509b4e848230dc6758ef62f4c293b8ef1fd15d0b80c"
+      "version": "0.3.3",
+      "sha256": "96294c2b98b76fdb7712822cd8b27e8cb7b04f427e3781f56869752f4f9b9596"
     },
     {
       "id": "pink_encounters_trainers",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.2",
-      "sha256": "98610f4ee4496d6018582ab950dc4ac1027ed448d9e6d37d88d793a77c869358"
+      "version": "0.3.3",
+      "sha256": "86d4d174738e203bbbee053324ed5bfaa3402cbb41aadff30ef71f631e799f8b"
     },
     {
       "id": "pink_palettes",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.2",
-      "sha256": "bd7c3343e5b3fab2f5ba37e3286239c3e5abefdd422c4c5c7bb3ef89e597d4d9"
+      "version": "0.3.3",
+      "sha256": "9d58046730a105bf9e31e6b505c5b3dd1b6444f2fdb880515c07afa253e5b80a"
     },
     {
       "id": "pink_tilesets",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.2",
-      "sha256": "b07bbb3c491f140d09442a863c3a1f158d8ca7d3b88665754a00076cdcde20a9"
+      "version": "0.3.3",
+      "sha256": "a159fc9b2ed3ad9c6dafa2455c8338c15681c5264c100bdad151b7bc8293d4f4"
     },
     {
       "id": "pink_presentation",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.2",
-      "sha256": "73b746dd4d588e791008dd068fae7036423750ad8aea87be28935ce7e7951d4d"
+      "version": "0.3.3",
+      "sha256": "041f4d3ce0ff848fab0d5423697a69136fed6d21c2285f606c95a411c6f57b5a"
     },
     {
       "id": "pink_world_tweaks",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.2",
-      "sha256": "d2043220c214a904a15bd1e8fe552eb991c34a663a4e86e195cb105c11fda4c6"
+      "version": "0.3.3",
+      "sha256": "d5c30cf34aaa4b6e13d527b5583c9a61ed6e8120e9d43e317b6af0e8cab7e54e"
     },
     {
       "id": "pink_manga_events",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.2",
-      "sha256": "073e6ded019200189fd98d41ca763e82ada3adc554314123823ba5bc1c4e55eb"
+      "version": "0.3.3",
+      "sha256": "db3f0e9bdd55491ac2d47a2c0152d23d2d612f94fef9fcbe094a944b5878f81f"
     },
     {
       "id": "pink_voice",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.2",
-      "sha256": "7440eabe89b655c57253afb63497a98028a28f0feea2875b3d081a07e07bfa2a"
+      "version": "0.3.3",
+      "sha256": "1a34df199bed87f2dfe1cd656f5a3bd6018bffa56c1f3e62be73e65cffe35703"
     },
     {
       "id": "pink_achievements",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.2",
-      "sha256": "7a9f60bad62a2186e6f12225adf6057fe71497e04b908ac8dacb3d092346f7f9"
+      "version": "0.3.3",
+      "sha256": "e9353305525666b8bb20c06f1523881d0491fe0a9629552a2617f4dea545ba96"
     },
     {
       "id": "pink_look_picker",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.2",
-      "sha256": "1722bee4d75d9a3db8e8e32c0313557fb034b3e5934030b9caf6979675dbcb04"
+      "version": "0.3.3",
+      "sha256": "ed2f5dfd3999c5686dcfac518015ab238513898355891f9160754c099d65637c"
     },
     {
       "id": "name_tags",
       "source": "github",
       "repo": "ElvieBlooms/name_tags",
-      "version": "1.4.0",
-      "sha256": "36a3a468e136d9a52cd8d0a8a5fbd5ac338c1831284636d18b7ec5ffc0b79c97"
+      "version": "1.4.1",
+      "sha256": "d6fb6ec583d5796f846a183ad1d2bcde7bc26f243f857aca52ac5c83d7a9f61d"
     },
     {
       "id": "prism_importer",
@@ -153,8 +153,8 @@
       "id": "catch_of_the_day",
       "source": "github",
       "repo": "ElvieBlooms/catch_of_the_day",
-      "version": "0.1.0-beta.4",
-      "sha256": "5f1fad8b3eb87b53bfd03e83b2d48c2436a7eb7ddee69a1e565f6a62c12ed516",
+      "version": "1.0.0",
+      "sha256": "bbcd1223e239ab8f90a64f9fb65be29688915e7fd6d335f17f159d30f12a2cd0",
       "enabled": false
     },
     {

@@ -2,6 +2,22 @@
 
 All notable changes to this cart are recorded here, newest first.
 
+## [0.1.0-beta.4] - 2026-12-10
+
+### Fixed
+
+- The Busybody, manga Yellow and the Pikachu you meet in the overworld were
+  grey with ADVANCED colours. They have their own colours now: the Busybody
+  wears the rival's, and manga Yellow and Pikachu wear Pikachu's yellow.
+
+### Changed
+
+- The Busybody plays Yellow's unused song, as he does in Pink, in place of
+  the rival's theme. It plays from your own imported Yellow.
+- The Pink mods are pinned at 0.3.3, Facets 1.3.5, Emerald Lens 1.3.1, Name
+  Tags 1.4.1 and Catch of the Day 1.0.0 (still switched off). Your Facets and
+  Emerald Lens settings carry over.
+
 ## [0.1.0-beta.3] - 2026-11-26
 
 ### Added
