@@ -145,8 +145,8 @@
       "id": "field_notes",
       "source": "github",
       "repo": "ElvieBlooms/field_notes",
-      "version": "0.2.0",
-      "sha256": "e675743f355eb97630a2a8b8ff0cabef40ebf8fce4a760bb11de37e42e254b57",
+      "version": "0.2.1",
+      "sha256": "6aef731e2ea978c208d50d5be13d9aa7d5150499f9b08794539c85b607cb7be0",
       "enabled": false
     },
     {

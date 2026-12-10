@@ -72,7 +72,7 @@ has them on hand and turns them on in the Mods manager when they like:
 | Mod | What it adds |
 |---|---|
 | `recomp_achievements_online` (2.9.1) | posts your Pink achievements to the online leaderboard; loads right after `recomp_achievements` |
-| `field_notes` (0.2.0) | tester's checklists on the second screen, Pink's beta walkthrough included |
+| `field_notes` (0.2.1) | tester's checklists on the second screen, Pink's beta walkthrough included |
 | `catch_of_the_day` (1.0.0) | daily swarms and contests with a Route Report |
 
 A pin that's off is still downloaded and given its options, so switching it

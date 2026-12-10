@@ -15,7 +15,8 @@ All notable changes to this cart are recorded here, newest first.
 - The Busybody plays Yellow's unused song, as he does in Pink, in place of
   the rival's theme. It plays from your own imported Yellow.
 - The Pink mods are pinned at 0.3.3, Facets 1.3.5, Emerald Lens 1.3.1, Name
-  Tags 1.4.1 and Catch of the Day 1.0.0 (still switched off). Your Facets and
+  Tags 1.4.1, and Catch of the Day 1.0.0 and Field Notes 0.2.1 (both still
+  switched off; Field Notes has the updated Pink walkthrough). Your Facets and
   Emerald Lens settings carry over.
 
 ## [0.1.0-beta.3] - 2026-11-26
