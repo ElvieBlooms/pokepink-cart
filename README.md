@@ -23,7 +23,7 @@ Notes, which the cart carries switched off (see below).
 
 ## The Pink mods
 
-All eleven come from release `v0.3.3` of `ElvieBlooms/pokepink-g1r`, so
+All eleven come from release `v0.3.4` of `ElvieBlooms/pokepink-g1r`, so
 they share a version. `load_order` runs `pink_partner` first and the other
 Pink mods after it, then `recomp_achievements` before `pink_achievements`,
 and `facets` before `pink_look_picker`, so PRISM exists when Oak offers it.

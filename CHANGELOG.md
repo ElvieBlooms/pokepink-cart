@@ -6,6 +6,10 @@ All notable changes to this cart are recorded here, newest first.
 
 ### Fixed
 
+- Installing the cart's mods turned plain Yellow into Pink too. The Pink mods
+  now only run inside the cart, so plain Yellow and other carts play as
+  they normally would.
+
 - The Busybody, manga Yellow and the Pikachu you meet in the overworld were
   grey with ADVANCED colours. They have their own colours now: the Busybody
   wears the rival's, and manga Yellow and Pikachu wear Pikachu's yellow.
@@ -14,7 +18,7 @@ All notable changes to this cart are recorded here, newest first.
 
 - The Busybody plays Yellow's unused song, as he does in Pink, in place of
   the rival's theme. It plays from your own imported Yellow.
-- The Pink mods are pinned at 0.3.3, Facets 1.3.5, Emerald Lens 1.3.1, Name
+- The Pink mods are pinned at 0.3.4, Facets 1.3.5, Emerald Lens 1.3.1, Name
   Tags 1.4.1, and Catch of the Day 1.0.0 and Field Notes 0.2.1 (both still
   switched off; Field Notes has the updated Pink walkthrough). Your Facets and
   Emerald Lens settings carry over.

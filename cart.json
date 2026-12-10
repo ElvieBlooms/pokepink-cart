@@ -54,78 +54,78 @@
       "id": "pink_partner",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.3",
-      "sha256": "afdca9566fc88f400aca0501c7cc5c9a7ade5bc574a17dc9ddba9b608847ee08"
+      "version": "0.3.4",
+      "sha256": "a8304febd1aff504df5ad6cc1f010dd4b3d394ece5b99b4639174eaffcec4e95"
     },
     {
       "id": "pink_species",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.3",
-      "sha256": "96294c2b98b76fdb7712822cd8b27e8cb7b04f427e3781f56869752f4f9b9596"
+      "version": "0.3.4",
+      "sha256": "51107edf361c7b2ebe7baca89375d376df3f46b027593ac51978e8f105fc9aa5"
     },
     {
       "id": "pink_encounters_trainers",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.3",
-      "sha256": "86d4d174738e203bbbee053324ed5bfaa3402cbb41aadff30ef71f631e799f8b"
+      "version": "0.3.4",
+      "sha256": "a5a6fd1f0c08b82713a24487d5dbdb267823c6708a4129983dd06b69263e6713"
     },
     {
       "id": "pink_palettes",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.3",
-      "sha256": "9d58046730a105bf9e31e6b505c5b3dd1b6444f2fdb880515c07afa253e5b80a"
+      "version": "0.3.4",
+      "sha256": "2a914f1322caa7c48c931382f1c9d546db5f627b07e9589fa5dceca3716552bb"
     },
     {
       "id": "pink_tilesets",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.3",
-      "sha256": "a159fc9b2ed3ad9c6dafa2455c8338c15681c5264c100bdad151b7bc8293d4f4"
+      "version": "0.3.4",
+      "sha256": "905f8e44332990f4067838b697c6591e476620f79521bea4f411dd24f58a451e"
     },
     {
       "id": "pink_presentation",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.3",
-      "sha256": "041f4d3ce0ff848fab0d5423697a69136fed6d21c2285f606c95a411c6f57b5a"
+      "version": "0.3.4",
+      "sha256": "1925d48ac035cc464faf26f57b4b407ec6ed83c08005a5cde0e01324ca2e98fa"
     },
     {
       "id": "pink_world_tweaks",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.3",
-      "sha256": "d5c30cf34aaa4b6e13d527b5583c9a61ed6e8120e9d43e317b6af0e8cab7e54e"
+      "version": "0.3.4",
+      "sha256": "f5f4df6f25334ec16fbc949772348a4aec84f86dec460f9992ad76d656f9bb2c"
     },
     {
       "id": "pink_manga_events",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.3",
-      "sha256": "db3f0e9bdd55491ac2d47a2c0152d23d2d612f94fef9fcbe094a944b5878f81f"
+      "version": "0.3.4",
+      "sha256": "b59c4a5c97db138e85205e7531d8e4b470ea4c08edc1323bf2d63b5478310e44"
     },
     {
       "id": "pink_voice",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.3",
-      "sha256": "1a34df199bed87f2dfe1cd656f5a3bd6018bffa56c1f3e62be73e65cffe35703"
+      "version": "0.3.4",
+      "sha256": "a77ae6336f00a8a3794dd9ef25a231eae2d425a7621eeadd92b52b793743cad1"
     },
     {
       "id": "pink_achievements",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.3",
-      "sha256": "e9353305525666b8bb20c06f1523881d0491fe0a9629552a2617f4dea545ba96"
+      "version": "0.3.4",
+      "sha256": "5d4f04ae9348fae00259df481f7bd3314f49413514a9fcd45767c4ac1fccdd7b"
     },
     {
       "id": "pink_look_picker",
       "source": "github",
       "repo": "ElvieBlooms/pokepink-g1r",
-      "version": "0.3.3",
-      "sha256": "ed2f5dfd3999c5686dcfac518015ab238513898355891f9160754c099d65637c"
+      "version": "0.3.4",
+      "sha256": "d696415cb8de9d42ba9a33054375d42e385aba73e7c5fedd4dc647c913b4b733"
     },
     {
       "id": "name_tags",
